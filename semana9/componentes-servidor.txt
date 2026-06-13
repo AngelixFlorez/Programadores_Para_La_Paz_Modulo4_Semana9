@@ -1,0 +1,14 @@
+Sistema operativo:
+El sistema operativo es la capa base que administra los recursos del hardware (CPU, memoria, disco) y proporciona los servicios necesarios para que las aplicaciones puedan ejecutarse. Sin un sistema operativo, el servidor no podría gestionar procesos ni conexiones de red.
+
+Node.js:
+Node.js es un entorno de ejecución de JavaScript del lado del servidor que permite crear aplicaciones de red escalables. Está basado en el motor V8 de Chrome y utiliza un modelo de E/S sin bloqueo que lo hace eficiente para manejar múltiples solicitudes concurrentes.
+
+Aplicación server.js:
+server.js es el archivo principal de la aplicación que define la lógica del servidor utilizando Express. En este archivo se configuran las rutas (endpoints), se definen las respuestas a las solicitudes HTTP y se inicia el servidor en un puerto específico.
+
+Puerto:
+El puerto es un identificador numérico que permite al sistema operativo diferenciar entre múltiples servicios o aplicaciones que se ejecutan en la misma máquina. En este caso, el puerto 3000 es donde el servidor Express escucha las solicitudes entrantes.
+
+Logs:
+Los logs son registros que documentan la actividad del servidor, incluyendo solicitudes recibidas, errores y eventos del sistema. Son fundamentales para monitorear el rendimiento, diagnosticar problemas y mantener la seguridad del servidor.

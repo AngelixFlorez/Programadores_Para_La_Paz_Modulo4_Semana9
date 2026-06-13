@@ -1,0 +1,8 @@
+Es fundamental que las plataformas tecnológicas comunitarias 
+funcionen de manera estable y segura en un servidor porque las comunidades dependen de estas herramientas para comunicarse,
+acceder a información y realizar gestiones importantes. Un servidor inestable puede interrumpir el acceso a servicios esenciales, 
+generando desconfianza y frustración entre los usuarios. La seguridad es igualmente crítica, ya que los datos personales y
+comunitarios deben estar protegidos contra accesos no autorizados y ciberataques. Además, una plataforma confiable fomenta
+la participación activa de la comunidad y fortalece el sentido de pertenencia. Por último, contar con mecanismos de 
+monitoreo, logs y mantenimiento preventivo permite detectar y resolver problemas antes de que afecten a los usuarios,
+garantizando así la continuidad del servicio.
