@@ -1,0 +1,8 @@
+Flujo del sistema "Petición en 3 Clics"
+
+1. Un ciudadano accede a la plataforma y crea una nueva causa ingresando título, descripción y fecha.
+2. La causa se registra y almacena en la base de datos con un identificador único.
+3. Otros ciudadanos navegan por las causas activas y pueden registrar su apoyo haciendo clic en "Apoyar".
+4. Cada apoyo queda vinculado a la causa mediante el causa_id y se cuenta en tiempo real.
+5. Cuando una causa alcanza la cantidad de apoyos definida, el sistema genera automáticamente un documento PDF con la petición formal.
+6. El PDF generado queda disponible para descarga y puede ser presentado ante autoridades.

@@ -1,0 +1,15 @@
+Modelo de datos - "Petición en 3 Clics"
+
+Entidad: Causa
+- id: identificador único de la causa (entero, clave primaria)
+- titulo: nombre breve de la causa (texto)
+- descripcion: explicación detallada de la causa (texto)
+- fecha: fecha de creación de la causa (fecha/hora)
+Propósito: Representa cada petición o causa creada por un ciudadano en la plataforma.
+
+Entidad: Apoyo
+- id: identificador único del apoyo (entero, clave primaria)
+- causa_id: identificador de la causa asociada (entero, clave foránea)
+- nombre: nombre de la persona que apoya (texto)
+- fecha: fecha en que se registró el apoyo (fecha/hora)
+Propósito: Registra cada muestra de apoyo de un ciudadano a una causa específica.
